@@ -18,6 +18,7 @@ def test_format_tracking_hud_text_zero_and_positive_counts():
 
 
 def test_compute_box_center_and_size_rounding_and_center():
+    """Verify rounding of box coordinates and integer center/size calculation."""
     box = np.array([10.2, 20.6, 50.4, 80.9])
     assert compute_box_center_and_size(box) == (10, 21, 50, 81, 40, 60, 30, 51)
 
